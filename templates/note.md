@@ -1,12 +1,13 @@
 # [Mavzu]: [qayd sarlavhasi]
 
+- Yo‘nalish: Backend / DevOps / AI
 - Sana: YYYY-MM-DD
-- Manba yoki kontekst:
-- Holat: o‘rganyapman / tekshirildi
+- Holat: Draft / Practiced / Verified
+- Manba yoki muhit:
 
 ## Asosiy g‘oya
 
-O‘z so‘zlaringiz bilan qisqa tushuntiring.
+Tushunchani o‘z so‘zlaringiz bilan izohlang.
 
 ## Muhim tafsilotlar
 
@@ -21,7 +22,7 @@ O‘z so‘zlaringiz bilan qisqa tushuntiring.
 Kutilgan natija:
 
 ~~~text
-# Natija
+# Haqiqiy natija
 ~~~
 
 ## Xatolar va yechim
@@ -30,10 +31,11 @@ Kutilgan natija:
 - Sabab:
 - Yechim:
 
-## Xulosa va keyingi savol
+## Xulosa
 
 - Nima aniq bo‘ldi?
-- Keyin nimani o‘rganish kerak?
+- Qaysi cheklov yoki trade-off muhim?
+- Keyingi qadam nima?
 
 ## Manbalar
 
