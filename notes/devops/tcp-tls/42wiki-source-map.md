@@ -6,32 +6,32 @@ Tekshirildi: 2026-12-08. 42Wiki qidiruv API’si (/api/search) va maqolalar graf
 
 ### 1. Tarmoq va TCP poydevori
 
-- [TCP/IP](https://wiki.42.uz/api/page/TCP-IP) — to‘rt qatlam va encapsulation.
-- [IP](https://wiki.42.uz/api/page/IP), [DNS](https://wiki.42.uz/api/page/DNS), [Port](https://wiki.42.uz/api/page/Port), [Socket](https://wiki.42.uz/api/page/Socket) — manzilni topish va endpoint tushunchalari.
-- [TCP](https://wiki.42.uz/api/page/TCP), [SYN](https://wiki.42.uz/api/page/SYN), [ACK](https://wiki.42.uz/api/page/ACK) — ulanish ochish, ma’lumot oqimi va yopish.
-- [UDP](https://wiki.42.uz/api/page/UDP) — TCP bilan taqqoslash uchun.
+- [TCP/IP](https://wiki.42.uz/TCP-IP.md) — to‘rt qatlam va encapsulation.
+- [IP](https://wiki.42.uz/IP.md), [DNS](https://wiki.42.uz/DNS.md), [Port](https://wiki.42.uz/Port.md), [Socket](https://wiki.42.uz/Socket.md) — manzilni topish va endpoint tushunchalari.
+- [TCP](https://wiki.42.uz/TCP.md), [SYN](https://wiki.42.uz/SYN.md), [ACK](https://wiki.42.uz/ACK.md) — ulanish ochish, ma’lumot oqimi va yopish.
+- [UDP](https://wiki.42.uz/UDP.md) — TCP bilan taqqoslash uchun.
 
 ### 2. HTTPS va TLS
 
-- [HTTPS](https://wiki.42.uz/api/page/HTTPS) — HTTP ma’lumotlari TLS bilan himoyalanishi.
-- [TLS](https://wiki.42.uz/api/page/TLS) — maxfiylik, yaxlitlik, autentifikatsiya va umumiy handshake ko‘rinishi.
-- [TLS Handshake](https://wiki.42.uz/api/page/TLS-Handshake) — juda qisqa atama sahifasi.
-- [TLS 1.3](https://wiki.42.uz/api/page/TLS-1-3) — 1-RTT, 0-RTT va TLS 1.2 bilan taqqoslash.
-- [SSL](https://wiki.42.uz/api/page/SSL), [mTLS](https://wiki.42.uz/api/page/mTLS), [SNI](https://wiki.42.uz/api/page/SNI) — tarixiy nom, client sertifikati va server nomini ko‘rsatish.
+- [HTTPS](https://wiki.42.uz/HTTPS.md) — HTTP ma’lumotlari TLS bilan himoyalanishi.
+- [TLS](https://wiki.42.uz/TLS.md) — maxfiylik, yaxlitlik, autentifikatsiya va umumiy handshake ko‘rinishi.
+- [TLS Handshake](https://wiki.42.uz/TLS-Handshake.md) — juda qisqa atama sahifasi.
+- [TLS 1.3](https://wiki.42.uz/TLS-1-3.md) — 1-RTT, 0-RTT va TLS 1.2 bilan taqqoslash.
+- [SSL](https://wiki.42.uz/SSL.md), [mTLS](https://wiki.42.uz/mTLS.md), [SNI](https://wiki.42.uz/SNI.md) — tarixiy nom, client sertifikati va server nomini ko‘rsatish.
 
 ### 3. Sertifikatlar va kalit almashish
 
-- [X.509 Certificate](https://wiki.42.uz/api/page/X509-Certificate), [Certificate](https://wiki.42.uz/api/page/Certificate), [Certificate Authority](https://wiki.42.uz/api/page/Certificate-Authority), [PKI](https://wiki.42.uz/api/page/PKI) — sertifikat, CA va ishonch zanjiri.
-- [Diffie–Hellman](https://wiki.42.uz/api/page/Diffie-Hellman), [ECC](https://wiki.42.uz/api/page/ECC-Elliptic-Curve), [Perfect Forward Secrecy](https://wiki.42.uz/api/page/Perfect-Forward-Secrecy) — umumiy sir va sessiyalar orasidagi himoya.
-- [Cryptography](https://wiki.42.uz/api/page/Cryptography), [Encryption](https://wiki.42.uz/api/page/Encryption), [HMAC](https://wiki.42.uz/api/page/HMAC), [AES-GCM](https://wiki.42.uz/api/page/AES-GCM) — ochiq kalitli va simmetrik kriptografiya, autentifikatsiyalangan shifrlash.
-- [RSA](https://wiki.42.uz/api/page/RSA), [Key-Derivation-Function](https://wiki.42.uz/api/page/Key-Derivation-Function), [SHA](https://wiki.42.uz/api/page/SHA), [ChaCha20](https://wiki.42.uz/api/page/ChaCha20), [AEAD](https://wiki.42.uz/api/page/AEAD), [CSR](https://wiki.42.uz/api/page/CSR-Certificate-Signing-Request) — handshake’dagi imzo, hash, kalit hosil qilish va boshqa algoritmlar uchun qo‘shimcha manbalar.
+- [X.509 Certificate](https://wiki.42.uz/X509-Certificate.md), [Certificate](https://wiki.42.uz/Certificate.md), [Certificate Authority](https://wiki.42.uz/Certificate-Authority.md), [PKI](https://wiki.42.uz/PKI.md) — sertifikat, CA va ishonch zanjiri.
+- [Diffie–Hellman](https://wiki.42.uz/Diffie-Hellman.md), [ECC](https://wiki.42.uz/ECC-Elliptic-Curve.md), [Perfect Forward Secrecy](https://wiki.42.uz/Perfect-Forward-Secrecy.md) — umumiy sir va sessiyalar orasidagi himoya.
+- [Cryptography](https://wiki.42.uz/Cryptography.md), [Encryption](https://wiki.42.uz/Encryption.md), [HMAC](https://wiki.42.uz/HMAC.md), [AES-GCM](https://wiki.42.uz/AES-GCM.md) — ochiq kalitli va simmetrik kriptografiya, autentifikatsiyalangan shifrlash.
+- [RSA](https://wiki.42.uz/RSA.md), [Key-Derivation-Function](https://wiki.42.uz/Key-Derivation-Function.md), [SHA](https://wiki.42.uz/SHA.md), [ChaCha20](https://wiki.42.uz/ChaCha20.md), [AEAD](https://wiki.42.uz/AEAD.md), [CSR](https://wiki.42.uz/CSR-Certificate-Signing-Request.md) — handshake’dagi imzo, hash, kalit hosil qilish va boshqa algoritmlar uchun qo‘shimcha manbalar.
 
 ### 4. HTTP transporti va amaliy kuzatuv
 
-- [QUIC](https://wiki.42.uz/api/page/QUIC), [HTTP/2](https://wiki.42.uz/api/page/HTTP-2), [HTTP/3](https://wiki.42.uz/api/page/HTTP-3) — HTTPS har doim TCP ustida bo‘lmasligini tushunish.
-- [curl](https://wiki.42.uz/api/page/curl), [Wireshark](https://wiki.42.uz/api/page/Wireshark), [tcpdump](https://wiki.42.uz/api/page/tcpdump) — ulanish va handshake’ni kuzatish vositalari.
-- [Network Sniffing](https://wiki.42.uz/api/page/Network-Sniffing), [Network Analysis](https://wiki.42.uz/api/page/Network-Analysis), [Timeout](https://wiki.42.uz/api/page/Timeout), [netstat](https://wiki.42.uz/api/page/netstat), [lsof](https://wiki.42.uz/api/page/lsof) — trafikni ko‘rish va TCP muammolarini tashxislash.
-- [MITM](https://wiki.42.uz/api/page/MITM), [SSL Strip](https://wiki.42.uz/api/page/SSL-Strip), [HSTS](https://wiki.42.uz/api/page/HSTS), [SSL Certificate](https://wiki.42.uz/api/page/SSL-Certificate), [Let’s Encrypt](https://wiki.42.uz/api/page/Lets-Encrypt) — HTTPS himoyasi, sertifikat olish va noto‘g‘ri konfiguratsiya xavflari.
+- [QUIC](https://wiki.42.uz/QUIC.md), [HTTP/2](https://wiki.42.uz/HTTP-2.md), [HTTP/3](https://wiki.42.uz/HTTP-3.md) — HTTPS har doim TCP ustida bo‘lmasligini tushunish.
+- [curl](https://wiki.42.uz/curl.md), [Wireshark](https://wiki.42.uz/Wireshark.md), [tcpdump](https://wiki.42.uz/tcpdump.md) — ulanish va handshake’ni kuzatish vositalari.
+- [Network Sniffing](https://wiki.42.uz/Network-Sniffing.md), [Network Analysis](https://wiki.42.uz/Network-Analysis.md), [Timeout](https://wiki.42.uz/Timeout.md), [netstat](https://wiki.42.uz/netstat.md), [lsof](https://wiki.42.uz/lsof.md) — trafikni ko‘rish va TCP muammolarini tashxislash.
+- [MITM](https://wiki.42.uz/MITM.md), [SSL Strip](https://wiki.42.uz/SSL-Strip.md), [HSTS](https://wiki.42.uz/HSTS.md), [SSL Certificate](https://wiki.42.uz/SSL-Certificate.md), [Let’s Encrypt](https://wiki.42.uz/Lets-Encrypt.md) — HTTPS himoyasi, sertifikat olish va noto‘g‘ri konfiguratsiya xavflari.
 
 ## Qidiruvda alohida maqola topilmagan mavzular
 
