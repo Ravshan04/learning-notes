@@ -1,10 +1,9 @@
-# Notes
+# O‘rganish qaydlari
 
-Har bir mavzu uchun papka yarating; masalan:
+Qaydlarni quyidagi uch yo‘nalishda saqlaymiz:
 
-- linux/
-- containers/
-- networking/
-- programming/
+1. [Backend](backend/README.md) — asosiy yo‘nalish.
+2. [DevOps](devops/README.md) — asosiy yo‘nalish.
+3. [AI](ai/README.md) — qo‘shimcha yo‘nalish.
 
-Yangi qaydni templates/note.md shablonidan ko‘chirib, mazmuniga mos nom bering. Fayl nomlarida mavzu va tushunchani ifodalovchi qisqa nom ishlating.
+Yangi qaydlar tegishli bo‘lim ichida YYYY-MM-DD-mavzu.md nomi bilan yoziladi.
