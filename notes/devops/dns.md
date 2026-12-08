@@ -1,6 +1,6 @@
 # DNS: domen nomidan tarmoq xizmatigacha
 
-> **Holat:** O‘qib chiqilgan, amaliy buyruqlarni o‘z muhitida tekshirish kerak  
+> **Holat:** O‘qib chiqilgan, amaliy buyruqlarni o‘z muhitida tekshirish kerak
 > **Yo‘nalish:** DevOps / tarmoqlar
 
 ## 1. DNS nima?
