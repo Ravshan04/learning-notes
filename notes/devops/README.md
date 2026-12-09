@@ -16,7 +16,7 @@ Hozirgacha o‘rganilgan container prototipi alohida [mini-container-learning](h
 
 TCP va TLS’ni noldan o‘rganish uchun [darslar rejasi](tcp-tls/README.md) va [42Wiki manbalar xaritasi](tcp-tls/42wiki-source-map.md) bor.
 
-DNS’ning ishlash modeli, yozuv turlari, cache, DNSSEC, shifrlangan DNS va amaliy diagnostikani [DNS maqolasidan](dns.md) o‘rganing. Kirish uchun [42Wiki DNS sahifasi](https://wiki.42.uz/DNS.md) ham bor.
+DNS’ning ishlash modeli, yozuv turlari, cache, DNSSEC, shifrlangan DNS va amaliy diagnostikani [DNS maqolasidan](dns/README.md) o‘rganing. Kirish uchun [42Wiki DNS sahifasi](https://wiki.42.uz/DNS.md) ham bor.
 
 ## Qayd yozish
 
